@@ -1,0 +1,15 @@
+[project]
+name = "practica-bbdd-vectorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pinecone>=10.3.0",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+]
